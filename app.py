@@ -14,19 +14,19 @@ mentors = [
     {
         "name": "Ana Silva", 
         "sector": "Fintech & SaaS", 
-        "keywords": ["capital", "inversion", "b2b", "finanzas", "pitch"],
+        "keywords": ["capital", "inversion", "b2b", "business-to-business", "finanzas", "financial", "pitch"],
         "bio": "Ex-directora de un fondo de Venture Capital. Ayuda a estructurar rondas de inversión."
     },
     {
         "name": "David Gómez", 
         "sector": "E-commerce & Consumer", 
-        "keywords": ["marketing", "growth", "ventas", "usuarios", "retencion"],
+        "keywords": ["marketing", "growth", "ventas", "usuarios", "user", "retencion", "retention", "e-commerce", "consumer"],
         "bio": "Fundador exitoso. Experto en escalar startups desde cero a 10,000 usuarios."
     },
     {
         "name": "Elena Rojas", 
         "sector": "Healthtech & Impact", 
-        "keywords": ["operaciones", "producto", "equipo", "escala", "impacto"],
+        "keywords": ["operaciones", "producto", "equipo", "escala", "scale", "impacto", "operations"],
         "bio": "Especialista en Product Management y operaciones eficientes."
     }
 ]
